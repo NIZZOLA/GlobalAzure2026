@@ -1,0 +1,93 @@
+
+--- slide ---
+Dúvidas
+
+--- slide ---
+Obrigado(a)
+Gustavo Bigardi & Marcio Nizzola
+
+--- slide ---
+Criando seu primeiro AI Agent com Azure OpenAI
+
+--- slide ---
+Gustavo Bigardi
+CTO @ 
+Clarus
+ IT
+Bio
+6x Microsoft MVP. Trabalho com .NET, 
+Node.js
+, Azure e AI no dia a dia, sempre buscando formas de resolver problemas complexos com tecnologia.
+https://
+about.me
+/
+gbbigardi
+
+--- slide ---
+Marcio Nizzola
+Principal Architect @ CI&T
+\
+Bio
+Principal Architect na CI&T, Professor na Etec de Itu, Microsoft MVP 
+Developers
+ Technologies 2022-2026, atuando com .NET, Azure e IA.
+https://
+www.linkedin.com
+/in/
+nizzola
+/
+
+--- slide ---
+Agenda
+Tópicos 
+Abertura e alinhamento
+Demo do projeto pronto
+Visão da arquitetura
+Setup Azure e configuração local
+Hands-on guiado
+Testes e refinamento
+Fechamento e próximos passos
+
+--- slide ---
+Hoje a ideia é sair do conceito e montar algo real: uma aplicação web .NET que usa Azure OpenAI como agente de atendimento. Ela não vai só responder texto — vai decidir quando consultar informações e quando executar uma ação.
+
+--- slide ---
+Demo!
+
+--- slide ---
+Usuário
+ ─▶ Razor Page ─▶ 
+AgentService
+ ─▶ Azure OpenAI (
+modelo
+)
+                             │             │
+                             │             └─▶ decide chamar tools
+                             │
+                             └─▶ Tool: 
+KnowledgeBase
+ (JSON local)
+                             │
+                             └─▶ Tool: Ticket (
+simulado
+em
+memória
+)
+
+--- slide ---
+Repositório
+https://
+github.com
+/
+gustavobigardi
+/gab-2026-ua-dotnet-azure-ai
+Branch 
+boilerplate
+: 
+main
+Branch com a demo pronta
+: demo-finalizada
+Detalhes do 
+lab
+ no 
+README.md
